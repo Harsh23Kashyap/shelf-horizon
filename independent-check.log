@@ -1,0 +1,18 @@
+{"worlds_independently_checked": 24}
+{"worlds_independently_checked": 48}
+{"worlds_independently_checked": 72}
+{"worlds_independently_checked": 96}
+{"worlds_independently_checked": 120}
+{"worlds_independently_checked": 144}
+{"worlds_independently_checked": 168}
+{"worlds_independently_checked": 192}
+{
+  "state": "passed",
+  "checks": {
+    "worlds": 192,
+    "calendar_rows_both_modes": 172032,
+    "independent_marginal_means": 86016,
+    "independent_endpoint_distributions": 3072,
+    "coordinate_candidate_means": 18432
+  }
+}

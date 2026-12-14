@@ -1,0 +1,6 @@
+{
+  "state": "passed",
+  "scientific_result_bodies_equal": 194,
+  "terminal_timing_compared": false,
+  "reason": "Elapsed wall time is observational; all192 deterministic archives,manifest andsummary compared byte for byte."
+}
